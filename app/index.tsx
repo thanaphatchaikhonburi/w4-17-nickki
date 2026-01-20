@@ -1,6 +1,6 @@
-import { View, Text, TextInput, TouchableOpacity, StyleSheet } from "react-native";
-import { useState , useEffect } from "react";
-import AsyncStorage from '@react-native-async-storage/async-storage'
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { useEffect, useState } from "react";
+import { StyleSheet, Text, TextInput, TouchableOpacity, View } from "react-native";
 
 export default function Home() {
     const [value, setValue] = useState("")
@@ -17,7 +17,7 @@ export default function Home() {
         setValue("")
     }
 
-    //สั่งให้โหลด
+    //สั่งให้โหลด 11111
 async function loadAnimal(){
   const a =   await AsyncStorage.getItem("animal")
   // setAnimalName(a!.toString())
