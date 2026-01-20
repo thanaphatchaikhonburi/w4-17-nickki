@@ -17,7 +17,7 @@ export default function Home() {
         setValue("")
     }
 
-    //สั่งให้โหลด 11111
+    //สั่งให้โหลด 22222
 async function loadAnimal(){
   const a =   await AsyncStorage.getItem("animal")
   // setAnimalName(a!.toString())
